@@ -1,0 +1,14 @@
+{
+  "scene": "cap",
+  "size": ["wide", "portrait"],
+  "background": "pink",
+  "options": {
+    "colour": "night",
+    "brim": "turmeric"
+  },
+  "art": {
+    "badge": {
+      "design": "badge"
+    }
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "scene": "stationery",
+  "size": ["wide", "portrait"],
+  "background": "ink",
+  "art": {
+    "letter": {
+      "design": "letterhead"
+    },
+    "envelope": {
+      "design": "envelope"
+    },
+    "front": {
+      "design": "card-front"
+    },
+    "back": {
+      "design": "card-back",
+      "theme": "pink"
+    },
+    "notebook": {
+      "design": "notebook",
+      "theme": "turmeric"
+    }
+  }
+}

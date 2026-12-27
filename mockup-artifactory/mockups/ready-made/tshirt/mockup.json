@@ -1,0 +1,17 @@
+{
+  "scene": "tshirt",
+  "size": ["wide", "portrait"],
+  "background": "turmeric",
+  "options": {
+    "colour": "ink",
+    "show": "both"
+  },
+  "art": {
+    "front": {
+      "design": "tee-front"
+    },
+    "back": {
+      "design": "tee-back"
+    }
+  }
+}

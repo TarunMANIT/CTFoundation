@@ -1,0 +1,10 @@
+{
+  "scene": "banner",
+  "size": ["wide", "portrait"],
+  "background": "mist",
+  "art": {
+    "banner": {
+      "design": "banner"
+    }
+  }
+}

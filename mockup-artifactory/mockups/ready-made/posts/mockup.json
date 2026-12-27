@@ -1,0 +1,25 @@
+{
+  "scene": "posts",
+  "size": ["wide", "portrait"],
+  "background": "mist",
+  "art": {
+    "a": {
+      "image": "samples/post-hello.png"
+    },
+    "b": {
+      "image": "samples/post-chaduvu.png"
+    },
+    "c": {
+      "image": "samples/post-one-line.png"
+    },
+    "d": {
+      "image": "samples/post-mentor.png"
+    },
+    "e": {
+      "image": "samples/post-talent.png"
+    },
+    "f": {
+      "image": "samples/post-events.png"
+    }
+  }
+}

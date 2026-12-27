@@ -1,0 +1,13 @@
+{
+  "scene": "sign",
+  "size": ["wide", "portrait"],
+  "background": "ink",
+  "options": {
+    "depth": 1
+  },
+  "art": {
+    "logo": {
+      "design": "sign"
+    }
+  }
+}

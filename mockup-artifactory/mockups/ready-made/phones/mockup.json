@@ -1,0 +1,19 @@
+{
+  "scene": "phones",
+  "size": ["wide", "portrait"],
+  "background": "ink",
+  "options": {
+    "colour": "night"
+  },
+  "art": {
+    "left": {
+      "image": "samples/website-programmes-phone.png"
+    },
+    "middle": {
+      "image": "samples/website-home-phone.png"
+    },
+    "right": {
+      "image": "samples/website-about-phone.png"
+    }
+  }
+}

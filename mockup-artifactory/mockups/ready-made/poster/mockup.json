@@ -1,0 +1,21 @@
+{
+  "scene": "poster",
+  "size": ["wide", "portrait"],
+  "background": "mist",
+  "options": {
+    "frame": "white"
+  },
+  "art": {
+    "left": {
+      "design": "poster",
+      "theme": "ink"
+    },
+    "right": {
+      "design": "poster",
+      "theme": "turmeric",
+      "headline": "Career *guidance* day",
+      "text": "Free for students and their parents. Date and venue to be announced.",
+      "icon": "career-guidance"
+    }
+  }
+}

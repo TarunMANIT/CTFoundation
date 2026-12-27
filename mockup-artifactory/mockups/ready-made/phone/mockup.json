@@ -1,0 +1,13 @@
+{
+  "scene": "phone",
+  "size": ["wide", "portrait"],
+  "background": "pink",
+  "options": {
+    "colour": "night"
+  },
+  "art": {
+    "screen": {
+      "image": "samples/website-home-phone.png"
+    }
+  }
+}

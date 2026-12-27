@@ -1,0 +1,16 @@
+{
+  "scene": "devices",
+  "size": ["wide", "portrait"],
+  "background": "mist",
+  "art": {
+    "laptop": {
+      "image": "samples/website-home-desktop.png"
+    },
+    "tablet": {
+      "image": "samples/website-programmes-tablet.png"
+    },
+    "phone": {
+      "image": "samples/website-home-phone.png"
+    }
+  }
+}

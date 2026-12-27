@@ -1,0 +1,25 @@
+{
+  "name": "08-events",
+  "template": "list",
+  "theme": "ink",
+  "headline": "Events we are planning",
+  "numbered": false,
+  "items": [
+    {
+      "name": "Career guidance day",
+      "text": "Honest answers on courses, costs and jobs."
+    },
+    {
+      "name": "Digital skills workshop",
+      "text": "Hands-on practice for school students."
+    },
+    {
+      "name": "Mentor meet",
+      "text": "Mentors and students meet for the first time."
+    },
+    {
+      "name": "Scholarship help desk",
+      "text": "Help with forms before the deadline."
+    }
+  ]
+}

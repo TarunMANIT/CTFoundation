@@ -1,0 +1,13 @@
+{
+  "_read_me": "Facts the foundation has confirmed. Leave a value empty until Tarun confirms it. The renderer prints the handle, and blocks donation or tax wording while these are empty or false.",
+  "handle": "",
+  "website": "",
+  "email": "",
+  "phone": "",
+  "address": "",
+  "donation_url": "",
+  "tax_registration_confirmed": false,
+  "telugu_checked_by_native_reader": false,
+  "programmes_started": false,
+  "team_roles": { "Tarun": "", "Kamal": "", "Jayanth": "" }
+}

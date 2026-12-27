@@ -1,0 +1,32 @@
+{
+  "scene": "pins",
+  "size": ["wide", "portrait"],
+  "background": "mist",
+  "art": {
+    "a": {
+      "design": "pin",
+      "theme": "turmeric",
+      "art": "mark"
+    },
+    "b": {
+      "design": "pin",
+      "theme": "pink",
+      "icon": "mentorship"
+    },
+    "c": {
+      "design": "pin",
+      "theme": "ink",
+      "art": "person"
+    },
+    "d": {
+      "design": "pin",
+      "theme": "leaf",
+      "word": "seva"
+    },
+    "e": {
+      "design": "pin",
+      "theme": "night",
+      "art": "muggu"
+    }
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "name": "event",
+  "template": "event",
+  "theme": "turmeric",
+  "headline": "Career guidance day",
+  "icon": "career-guidance",
+  "text": "Ask working professionals about courses, exams, costs and jobs.",
+  "date": "",
+  "time": "",
+  "venue": "",
+  "for": "Students and their parents"
+}

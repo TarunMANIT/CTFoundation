@@ -1,0 +1,13 @@
+{
+  "scene": "presentation",
+  "size": ["wide", "portrait"],
+  "background": "turmeric",
+  "options": {
+    "audience": true
+  },
+  "art": {
+    "slide": {
+      "design": "slide"
+    }
+  }
+}

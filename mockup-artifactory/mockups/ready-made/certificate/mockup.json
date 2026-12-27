@@ -1,0 +1,13 @@
+{
+  "scene": "certificate",
+  "size": ["wide", "portrait"],
+  "background": ["mist", "white"],
+  "options": {
+    "frame": "night"
+  },
+  "art": {
+    "certificate": {
+      "design": "certificate"
+    }
+  }
+}

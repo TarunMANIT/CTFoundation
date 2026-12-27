@@ -1,0 +1,13 @@
+{
+  "name": "09-mentor",
+  "template": "cta",
+  "theme": "turmeric",
+  "headline": "Could you mentor one student?",
+  "text": "A few steady hours can make the next step clearer.",
+  "cta": "Message us: MENTOR",
+  "word": "guruvu",
+  "sizes": [
+    "portrait",
+    "story"
+  ]
+}

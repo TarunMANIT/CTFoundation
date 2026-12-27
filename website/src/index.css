@@ -1,0 +1,48 @@
+@import "tailwindcss";
+
+@font-face { font-family: "Anek Latin"; src: url("./assets/fonts/anek-latin.woff2") format("woff2"); font-weight: 100 800; font-stretch: 75% 125%; font-display: swap; }
+@font-face { font-family: "Anek Telugu"; src: url("./assets/fonts/anek-telugu.woff2") format("woff2"); font-weight: 400 700; font-display: swap; unicode-range: U+0C00-0C7F, U+200C-200D; }
+@font-face { font-family: "Figtree"; src: url("./assets/fonts/figtree.woff2") format("woff2"); font-weight: 300 900; font-display: swap; }
+
+@theme {
+  --color-*: initial;
+  --color-ink: #2036d6;
+  --color-pink: #e0186c;
+  --color-turmeric: #ffc21a;
+  --color-leaf: #00a878;
+  --color-night: #0d1546;
+  --color-mist: #e6ecff;
+  --color-slate: #4a5178;
+  --color-white: #ffffff;
+  --font-display: "Anek Latin", "Anek Telugu", sans-serif;
+  --font-body: "Figtree", sans-serif;
+  --breakpoint-lg: 62.5rem;
+}
+
+@layer base {
+  html { scroll-padding-top: 6rem; }
+  html:has(dialog[open]) { overflow: hidden; }
+  body { @apply bg-white font-body text-[1.0625rem] leading-[1.55] text-night antialiased lg:text-lg; overflow-x: clip; }
+  h1, h2, h3 { @apply font-display text-balance; font-weight: 720; font-stretch: 104%; }
+  h1 { font-size: clamp(2.375rem, 12.4vw, 4rem); line-height: 0.92; letter-spacing: -0.036em; }
+  h2 { font-size: clamp(2.125rem, 3.9vw, 3.5rem); line-height: 1.02; letter-spacing: -0.022em; }
+  h3 { font-size: clamp(1.5rem, 1.9vw, 1.875rem); line-height: 1.08; letter-spacing: -0.01em; }
+  p { max-width: 58ch; }
+  button { cursor: pointer; }
+  :focus-visible { outline: 4px solid var(--color-turmeric); outline-offset: 3px; box-shadow: 0 0 0 3px var(--color-night); }
+}
+
+@utility wrap { width: min(82.5rem, 100% - 2.5rem); margin-inline: auto; }
+/* Left edge of full-width panels, in line with .wrap. Uses the width of <main>, so scrollbars do not shift it. */
+@utility edge { padding-left: max(1.25rem, 50cqw - 41.25rem); }
+@utility inset { padding-inline: 1.25rem; @variant lg { padding-inline: clamp(2rem, 5cqw, 4.5rem); } }
+/* Telugu needs more line height than Latin. */
+@utility te { font-family: var(--font-display); font-weight: 600; line-height: 1.35; letter-spacing: 0; }
+/* Sharp, soft, sharp, soft. The corners swap when the box is pointed at. */
+@utility corners {
+  border-radius: 0 4rem 0 4rem; transition: border-radius 0.45s cubic-bezier(0.3, 1.4, 0.5, 1);
+  &:hover { border-radius: 4rem 0 4rem 0; }
+  @media (prefers-reduced-motion: reduce) { transition: none; }
+}
+
+@utility band { padding-block: clamp(4.75rem, 9vw, 8rem); }

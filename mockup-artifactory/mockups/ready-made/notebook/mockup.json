@@ -1,0 +1,18 @@
+{
+  "scene": "notebook",
+  "size": ["wide", "portrait"],
+  "background": "leaf",
+  "options": {
+    "strap": "white"
+  },
+  "art": {
+    "cover": {
+      "design": "notebook",
+      "theme": "ink"
+    },
+    "second": {
+      "design": "notebook",
+      "theme": "turmeric"
+    }
+  }
+}

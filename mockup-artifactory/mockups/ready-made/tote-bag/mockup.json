@@ -1,0 +1,14 @@
+{
+  "scene": "tote-bag",
+  "size": ["wide", "portrait"],
+  "background": "pink",
+  "options": {
+    "colour": "white",
+    "handles": "night"
+  },
+  "art": {
+    "print": {
+      "design": "tote"
+    }
+  }
+}

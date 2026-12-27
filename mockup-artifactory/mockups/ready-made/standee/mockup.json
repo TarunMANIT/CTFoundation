@@ -1,0 +1,21 @@
+{
+  "scene": "standee",
+  "size": ["wide", "portrait"],
+  "background": "mist",
+  "options": {
+    "count": 2
+  },
+  "art": {
+    "left": {
+      "design": "standee",
+      "theme": "pink"
+    },
+    "right": {
+      "design": "standee",
+      "theme": "ink",
+      "headline": "Every child deserves *a turn.*",
+      "text": "Free education, scholarships and mentors.",
+      "icon": ""
+    }
+  }
+}

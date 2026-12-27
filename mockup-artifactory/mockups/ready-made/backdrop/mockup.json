@@ -1,0 +1,16 @@
+{
+  "scene": "backdrop",
+  "size": ["wide", "portrait"],
+  "background": "night",
+  "options": {
+    "audience": true
+  },
+  "art": {
+    "backdrop": {
+      "design": "backdrop"
+    },
+    "podium": {
+      "design": "podium"
+    }
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "scene": "brochure",
+  "size": ["wide", "portrait"],
+  "background": "mist",
+  "art": {
+    "outside": {
+      "design": "brochure"
+    },
+    "cover": {
+      "design": "brochure-cover"
+    }
+  }
+}

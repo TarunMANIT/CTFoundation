@@ -1,0 +1,13 @@
+{
+  "scene": "mug",
+  "size": ["wide", "portrait"],
+  "background": "turmeric",
+  "options": {
+    "colour": "white"
+  },
+  "art": {
+    "wrap": {
+      "design": "mug"
+    }
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "name": "01-hello",
+  "template": "tiles",
+  "theme": "ink",
+  "headline": "Every child deserves *a turn.*",
+  "text": "Free education, scholarships and mentors. Starting in Andhra Pradesh and Telangana.",
+  "word": "chaduvu",
+  "sizes": [
+    "portrait",
+    "story"
+  ]
+}

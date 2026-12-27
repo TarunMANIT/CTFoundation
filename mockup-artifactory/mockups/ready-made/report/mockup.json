@@ -1,0 +1,13 @@
+{
+  "scene": "report",
+  "size": ["wide", "portrait"],
+  "background": "ink",
+  "art": {
+    "cover": {
+      "design": "report-cover"
+    },
+    "spread": {
+      "design": "report-spread"
+    }
+  }
+}

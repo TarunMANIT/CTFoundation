@@ -1,0 +1,15 @@
+/* Tailwind CSS v4: gives you bg-ink-blue, text-rani-pink, font-display and so on */
+@import "tailwindcss";
+
+@theme {
+  --color-ink-blue: #2036D6;
+  --color-rani-pink: #E0186C;
+  --color-turmeric: #FFC21A;
+  --color-leaf: #00A878;
+  --color-night-slate: #0D1546;
+  --color-mist: #E6ECFF;
+  --color-slate-text: #4A5178;
+  --color-chalk: #FFFFFF;
+  --font-display: "Anek Latin", "Anek Telugu", sans-serif;
+  --font-body: "Figtree", sans-serif;
+}

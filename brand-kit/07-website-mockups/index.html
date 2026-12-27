@@ -1,0 +1,8 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><title>CT Foundation homepage ideas</title>
+<meta name="claude:search" content="Three interactive homepage mockups for CT Foundation, an education foundation. Switch between One line, The turn and Daylight to compare bold blue, colour-tile and white designs with animation.">
+<meta name="viewport" content="width=device-width,initial-scale=1"><link rel="stylesheet" href="assets/brand.css">
+<style>body{height:100vh;height:100dvh;display:flex;flex-direction:column;background:#0D1546;overflow:hidden}nav{display:flex;gap:8px;padding:10px 14px;overflow-x:auto}button{flex:none;min-height:44px;padding:3px 20px 0;border:0;border-radius:22px;background:none;color:#fff;font:680 17px "Anek Latin",sans-serif;cursor:pointer}button[aria-pressed=true]{background:#FFC21A;color:#0D1546}iframe{flex:1;width:100%;border:0;background:#fff}</style></head>
+<body><nav aria-label="Homepage ideas"><button data-f="concept-1-one-line.html" aria-pressed="true">One line</button><button data-f="concept-2-the-turn.html" aria-pressed="false">The turn</button><button data-f="concept-3-daylight.html" aria-pressed="false">Daylight</button></nav>
+<iframe src="concept-1-one-line.html" title="Homepage mockup"></iframe>
+<script>{const b=[...document.querySelectorAll('button')],f=document.querySelector('iframe');b.forEach(x=>x.onclick=()=>{b.forEach(y=>y.setAttribute('aria-pressed',y===x));f.src=x.dataset.f})}</script></body></html>

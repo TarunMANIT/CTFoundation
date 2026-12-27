@@ -1,0 +1,10 @@
+{
+  "scene": "receipt",
+  "size": ["wide", "portrait"],
+  "background": "ink",
+  "art": {
+    "slip": {
+      "design": "receipt"
+    }
+  }
+}

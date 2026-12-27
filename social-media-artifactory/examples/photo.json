@@ -1,0 +1,10 @@
+{
+  "name": "photo",
+  "template": "photo",
+  "theme": "turmeric",
+  "photo": "placeholder-photo.png",
+  "alt": "Placeholder where an event photo goes",
+  "consent": true,
+  "headline": "What happened at our first event",
+  "text": "Replace this with one real result."
+}

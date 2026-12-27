@@ -1,0 +1,24 @@
+{
+  "name": "list",
+  "template": "list",
+  "theme": "white",
+  "headline": "How we plan to choose scholars",
+  "items": [
+    {
+      "name": "Rules first",
+      "text": "Published before applications open."
+    },
+    {
+      "name": "Free application",
+      "text": "Applying will never cost anything."
+    },
+    {
+      "name": "Panel review",
+      "text": "At least two people score each one."
+    },
+    {
+      "name": "Decision",
+      "text": "Every applicant hears back."
+    }
+  ]
+}

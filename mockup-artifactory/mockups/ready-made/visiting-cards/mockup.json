@@ -1,0 +1,13 @@
+{
+  "scene": "visiting-cards",
+  "size": ["wide", "portrait"],
+  "background": "turmeric",
+  "art": {
+    "front": {
+      "design": "card-front"
+    },
+    "back": {
+      "design": "card-back"
+    }
+  }
+}

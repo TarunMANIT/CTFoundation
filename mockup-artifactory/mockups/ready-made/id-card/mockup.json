@@ -1,0 +1,17 @@
+{
+  "scene": "id-card",
+  "size": ["wide", "portrait"],
+  "background": "pink",
+  "options": {
+    "strap": "ink"
+  },
+  "art": {
+    "front": {
+      "design": "id-front"
+    },
+    "back": {
+      "design": "id-back",
+      "theme": "turmeric"
+    }
+  }
+}

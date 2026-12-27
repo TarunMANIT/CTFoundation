@@ -1,0 +1,24 @@
+{
+  "name": "06-promises",
+  "template": "list",
+  "theme": "white",
+  "headline": "What we will publish every year",
+  "items": [
+    {
+      "name": "How scholars are chosen",
+      "text": "The rules, the panel and the number of applications."
+    },
+    {
+      "name": "Where the money goes",
+      "text": "Income and spending, set out by programme."
+    },
+    {
+      "name": "What changed for students",
+      "text": "Including what did not work."
+    },
+    {
+      "name": "How children are protected",
+      "text": "Our safeguarding policy."
+    }
+  ]
+}

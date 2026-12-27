@@ -1,0 +1,74 @@
+[
+  {
+    "name": "Ink Blue",
+    "hex": "#2036D6",
+    "rgb": [
+      32,
+      54,
+      214
+    ]
+  },
+  {
+    "name": "Rani Pink",
+    "hex": "#E0186C",
+    "rgb": [
+      224,
+      24,
+      108
+    ]
+  },
+  {
+    "name": "Turmeric",
+    "hex": "#FFC21A",
+    "rgb": [
+      255,
+      194,
+      26
+    ]
+  },
+  {
+    "name": "Leaf",
+    "hex": "#00A878",
+    "rgb": [
+      0,
+      168,
+      120
+    ]
+  },
+  {
+    "name": "Night Slate",
+    "hex": "#0D1546",
+    "rgb": [
+      13,
+      21,
+      70
+    ]
+  },
+  {
+    "name": "Mist",
+    "hex": "#E6ECFF",
+    "rgb": [
+      230,
+      236,
+      255
+    ]
+  },
+  {
+    "name": "Slate Text",
+    "hex": "#4A5178",
+    "rgb": [
+      74,
+      81,
+      120
+    ]
+  },
+  {
+    "name": "Chalk",
+    "hex": "#FFFFFF",
+    "rgb": [
+      255,
+      255,
+      255
+    ]
+  }
+]

@@ -1,0 +1,10 @@
+{
+  "scene": "letterhead",
+  "size": ["wide", "portrait"],
+  "background": "mist",
+  "art": {
+    "page": {
+      "design": "letterhead"
+    }
+  }
+}

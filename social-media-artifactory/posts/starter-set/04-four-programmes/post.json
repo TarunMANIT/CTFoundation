@@ -1,0 +1,47 @@
+{
+  "name": "04-four-programmes",
+  "template": "programme",
+  "slides": [
+    {
+      "template": "tiles",
+      "theme": "turmeric",
+      "headline": "Four reasons a capable child stops",
+      "text": "And the programme we are planning for each one."
+    },
+    {
+      "theme": "ink",
+      "headline": "Learning support",
+      "icon": "learning-support",
+      "word": "chaduvu",
+      "text": "For the child who has fallen behind, or has nowhere quiet to study."
+    },
+    {
+      "theme": "pink",
+      "headline": "Scholarships",
+      "icon": "scholarships",
+      "word": "scholarship",
+      "text": "For the family that cannot meet the cost of the next year."
+    },
+    {
+      "theme": "leaf",
+      "headline": "Mentorship",
+      "icon": "mentorship",
+      "word": "guruvu",
+      "text": "For the student making choices nobody at home has made before."
+    },
+    {
+      "theme": "night",
+      "headline": "Career guidance",
+      "icon": "career-guidance",
+      "word": "vrutti",
+      "text": "For the student who has not been told what is possible."
+    },
+    {
+      "template": "cta",
+      "theme": "ink",
+      "headline": "Know a student we should think about?",
+      "text": "We are listening before we launch.",
+      "cta": "Send us a message"
+    }
+  ]
+}
